@@ -1,0 +1,18 @@
+claude-code-team-kit
+====================
+
+This project is a port of the Cursor Team Kit (cursor/plugins/cursor-team-kit)
+to the Claude Code plugin format.
+
+Upstream source:  https://github.com/cursor/plugins/tree/main/cursor-team-kit
+Upstream license: MIT, © Cursor
+
+Changes from upstream:
+  - Adapted plugin manifest to Claude Code's .claude-plugin/{marketplace,plugin}.json format.
+  - Translated agent frontmatter (model: fast -> model: haiku; dropped is_background).
+  - Omitted the two Cursor .mdc rule files (no-inline-imports, typescript-exhaustive-switch)
+    because Claude Code has no equivalent always-applied-rule mechanism.
+  - Minor edits to remove Cursor-specific command references where they appeared.
+
+Skills, agents, and any included asset files retain their original content and
+authorship from the upstream project.

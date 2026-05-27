@@ -1,0 +1,13 @@
+{
+  "name": "team-kit",
+  "version": "0.1.0",
+  "description": "Workflows for CI, code review, shipping, verification, and test reliability. Ported to Claude Code from cursor/plugins/cursor-team-kit (MIT, © Cursor).",
+  "author": {
+    "name": "lukebward",
+    "url": "https://github.com/lukebward"
+  },
+  "homepage": "https://github.com/lukebward/claude-code-team-kit",
+  "repository": "https://github.com/lukebward/claude-code-team-kit",
+  "license": "MIT",
+  "keywords": ["ci", "code-review", "shipping", "testing", "verification", "automation"]
+}

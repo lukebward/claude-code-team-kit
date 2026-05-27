@@ -1,0 +1,17 @@
+{
+  "name": "claude-code-team-kit",
+  "owner": {
+    "name": "lukebward",
+    "url": "https://github.com/lukebward"
+  },
+  "plugins": [
+    {
+      "name": "team-kit",
+      "source": "./team-kit",
+      "description": "Workflows for CI, code review, shipping, verification, and test reliability. Ported from cursor/plugins (cursor-team-kit).",
+      "version": "0.1.0",
+      "category": "developer-tools",
+      "keywords": ["ci", "code-review", "shipping", "testing", "verification", "automation"]
+    }
+  ]
+}
